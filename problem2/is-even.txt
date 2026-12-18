@@ -1,0 +1,36 @@
+Задача №2. Чётное или нечётное число
+
+Условие:
+Напиши функцию isEven, которая принимает целое число и возвращает:
+- true, если число чётное;
+- false, если число нечётное.
+
+Примеры:
+isEven(2)  // true
+isEven(5)  // false
+isEven(0)  // true
+isEven(-4) // true
+isEven(-3) // false
+
+
+Требования:
+- Принимает int.
+- Возвращает bool.
+- Не используй готовые библиотеки для определения чётности.
+
+
+Шаблон:
+package main
+
+import "fmt"
+
+func isEven(n int) bool {
+    // Твой код здесь
+}
+
+func main() {
+    fmt.Println(isEven(2))
+    fmt.Println(isEven(5))
+    fmt.Println(isEven(0))
+    fmt.Println(isEven(-4))
+}
