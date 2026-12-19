@@ -1,0 +1,35 @@
+Задача №3. Максимум из трёх чисел
+
+Условие:
+Напиши функцию maxOfThree, которая принимает три целых числа и возвращает наибольшее из них.
+
+Примеры:
+maxOfThree(3, 7, 5)   // 7
+maxOfThree(10, 2, 8)  // 10
+maxOfThree(-5, -2, -9) // -2
+maxOfThree(4, 4, 2)   // 4
+maxOfThree(5, 5, 5)   // 5
+
+
+Требования:
+- Принимает три аргумента типа int.
+- Возвращает int.
+- Не используй встроенные функции поиска максимума.
+- Постарайся решить задачу самостоятельно с помощью условий.
+
+
+Шаблон:
+package main
+
+import "fmt"
+
+func maxOfThree(a, b, c int) int {
+    // Твой код здесь
+}
+
+func main() {
+    fmt.Println(maxOfThree(3, 7, 5))
+    fmt.Println(maxOfThree(10, 2, 8))
+    fmt.Println(maxOfThree(-5, -2, -9))
+    fmt.Println(maxOfThree(4, 4, 2))
+}
