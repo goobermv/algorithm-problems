@@ -1,0 +1,45 @@
+адача №4. Факториал числа
+
+Условие:
+Напиши функцию factorial, которая принимает целое неотрицательное число n и возвращает его факториал.
+Факториал — это произведение всех целых положительных чисел от 1 до n.
+Обозначается n!.
+
+Например:
+5! = 5 \times 4 \times 3 \times 2 \times 1 = 120
+
+Особый случай:
+0! = 1
+
+Примеры
+factorial(0) // 1
+factorial(1) // 1
+factorial(3) // 6
+factorial(5) // 120
+factorial(6) // 720
+
+
+Требования
+- Принимает int.
+- Возвращает int.
+- Используй цикл for.
+- Не используй рекурсию.
+- Считай, что входные значения неотрицательные и результат помещается в int.
+
+
+Шаблон решения
+package main
+
+import "fmt"
+
+func factorial(n int) int {
+    // Твой код здесь
+}
+
+func main() {
+    fmt.Println(factorial(0))
+    fmt.Println(factorial(1))
+    fmt.Println(factorial(3))
+    fmt.Println(factorial(5))
+    fmt.Println(factorial(6))
+}
