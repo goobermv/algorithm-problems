@@ -1,0 +1,39 @@
+Задача №6. Разворот числа (Reverse Integer)
+
+Условие:
+Напиши функцию reverseNumber, которая принимает целое неотрицательное число и возвращает число с цифрами в обратном порядке.
+
+Например:
+reverseNumber(123)  // 321
+reverseNumber(4567) // 7654
+reverseNumber(100)  // 1
+reverseNumber(9)    // 9
+reverseNumber(0)    // 0
+
+
+Обрати внимание: ведущие нули после разворота не сохраняются, поскольку результат — целое число.
+
+Требования:
+- Принимает int.
+- Возвращает int.
+- Используй цикл for.
+- Не преобразовывай число в строку.
+- Используй арифметические операции.
+
+
+Шаблон:
+package main
+
+import "fmt"
+
+func reverseNumber(n int) int {
+    // Твой код здесь
+}
+
+func main() {
+    fmt.Println(reverseNumber(123))
+    fmt.Println(reverseNumber(4567))
+    fmt.Println(reverseNumber(100))
+    fmt.Println(reverseNumber(9))
+    fmt.Println(reverseNumber(0))
+}
