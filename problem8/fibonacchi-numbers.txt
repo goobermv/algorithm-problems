@@ -1,0 +1,53 @@
+Задача №8. Числа Фибоначчи
+
+Условие:
+Напиши функцию fibonacci, которая принимает индекс n и возвращает число Фибоначчи с этим индексом.
+
+Последовательность начинается так:
+0, 1, 1, 2, 3, 5, 8, 13, 21...
+
+Каждое следующее число — сумма двух предыдущих.
+
+Формально:
+F(0)=0
+
+F(1)=1
+
+F(n)=F(n-1)+F(n-2)
+
+Примеры:
+fibonacci(0)  // 0
+fibonacci(1)  // 1
+fibonacci(2)  // 1
+fibonacci(3)  // 2
+fibonacci(5)  // 5
+fibonacci(7)  // 13
+fibonacci(10) // 55
+
+
+Требования:
+- Принимает int.
+- Возвращает int.
+- Используй цикл for.
+- Не используй рекурсию.
+- Считай, что n неотрицательное и результат помещается в int.
+
+
+Шаблон:
+package main
+
+import "fmt"
+
+func fibonacci(n int) int {
+    // Твой код здесь
+}
+
+func main() {
+    fmt.Println(fibonacci(0))
+    fmt.Println(fibonacci(1))
+    fmt.Println(fibonacci(2))
+    fmt.Println(fibonacci(3))
+    fmt.Println(fibonacci(5))
+    fmt.Println(fibonacci(7))
+    fmt.Println(fibonacci(10))
+}
