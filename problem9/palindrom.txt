@@ -1,0 +1,41 @@
+Задача №9. Проверка палиндрома (Palindrome)
+
+Условие:
+Напиши функцию isPalindrome, которая принимает строку и возвращает true, если строка читается одинаково слева направо и справа налево.
+
+В противном случае возвращает false.
+
+Примеры:
+isPalindrome("level")  // true
+isPalindrome("radar")  // true
+isPalindrome("hello")  // false
+isPalindrome("abba")   // true
+isPalindrome("golang") // false
+isPalindrome("")       // true
+
+
+Требования:
+- Принимает string.
+- Возвращает bool.
+- Не используй готовые библиотеки для разворота строк.
+- Регистр учитывается: "Level" — не палиндром.
+- Пробелы учитываются.
+
+
+Шаблон:
+package main
+
+import "fmt"
+
+func isPalindrome(s string) bool {
+    // Твой код здесь
+}
+
+func main() {
+    fmt.Println(isPalindrome("level"))
+    fmt.Println(isPalindrome("radar"))
+    fmt.Println(isPalindrome("hello"))
+    fmt.Println(isPalindrome("abba"))
+    fmt.Println(isPalindrome("golang"))
+    fmt.Println(isPalindrome(""))
+}
