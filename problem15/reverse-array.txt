@@ -1,0 +1,27 @@
+Задача №15 — Развернуть массив
+
+Условия:
+Напиши функцию: func reverseArray(nums []int)
+- Не создавай дополнительный срез.
+- Используй один цикл.
+- Изменяй исходный срез.
+- Используй два индекса: левый и правый.
+
+Она должна развернуть срез на месте, то есть изменить исходный срез, а не создавать новый.
+
+Примеры:
+nums := []int{1, 2, 3, 4, 5}
+reverseArray(nums)
+fmt.Println(nums) // [5 4 3 2 1]
+
+nums := []int{10, 20, 30, 40}
+reverseArray(nums)
+fmt.Println(nums) // [40 30 20 10]
+
+nums := []int{7}
+reverseArray(nums)
+fmt.Println(nums) // [7]
+
+nums := []int{}
+reverseArray(nums)
+fmt.Println(nums) // []
