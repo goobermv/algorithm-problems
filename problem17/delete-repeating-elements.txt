@@ -1,0 +1,33 @@
+Задача №17. Удалить дубликаты из отсортированного массива
+
+Условия:
+Напиши функцию: func removeDuplicates(nums []int) int
+- Срез уже отсортирован по возрастанию.
+- Не используй дополнительные срезы.
+- Не используй map.
+- Изменяй исходный срез.
+- Используй один цикл.
+- Пустой срез должен возвращать 0.
+
+Она должна удалить дубликаты из отсортированного среза на месте и вернуть количество уникальных элементов.
+
+Примеры:
+nums := []int{1, 1, 2}
+k := removeDuplicates(nums)
+fmt.Println(k)         // 2
+fmt.Println(nums[:k])  // [1 2]
+
+nums := []int{0, 0, 1, 1, 2, 2, 3}
+k := removeDuplicates(nums)
+fmt.Println(k)         // 4
+fmt.Println(nums[:k])  // [0 1 2 3]
+
+nums := []int{1, 2, 3, 4}
+k := removeDuplicates(nums)
+fmt.Println(k)         // 4
+fmt.Println(nums[:k])  // [1 2 3 4]
+
+nums := []int{5, 5, 5, 5}
+k := removeDuplicates(nums)
+fmt.Println(k)         // 1
+fmt.Println(nums[:k])  // [5]
